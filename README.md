@@ -2,6 +2,8 @@
 
 Responsive homepage with a small Node.js backend for enquiries.
 
+**Live demo:** https://neon-homepage.onrender.com (may take a minute to wake; demo enquiries are not stored permanently)
+
 ## Run
 Needs Node.js 18+. No packages to install.
 
