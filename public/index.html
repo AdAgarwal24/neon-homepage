@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEON (Global Trade &amp; Logistics)</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<script>let t;try{t=localStorage.theme}catch{}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")</script>
+<meta name="description" content="Neon coordinates sourcing, export, import and logistics for businesses.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+<header><a class="logo" href="#home"><img src="images/logo.png" alt=""><span>NEON<small>Global Trade &amp; Logistics</small></span></a><div id="bar"></div><button id="theme" type="button"></button><button id="menu" aria-expanded="false">Menu</button>
+<nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#services">Services</a><a href="#network">Global Network</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section id="home" class="hero"><div class="bg"></div>
+ <div><h1 id="title"></h1><p id="intro"></p><p><b>Export. Import. Logistics.</b> One team coordinating suppliers, documents and cargo.</p>
+ <a class="btn" href="#contact" data-type="Business quote">Request a quote</a> <a class="btn ghost" href="#services">View services</a>
+ <div id="dots" aria-label="Choose slide"></div></div>
+ <form class="enquiry panel"><h2>Plan a shipment</h2>
+  <fieldset><legend>Transport mode</legend><label><input type="radio" name="mode" value="Sea" checked>Sea</label><label><input type="radio" name="mode" value="Air">Air</label><label><input type="radio" name="mode" value="Land">Land</label><label><input type="radio" name="mode" value="Multimodal">Multimodal</label></fieldset>
+  <label>Direction<select name="type"><option>Export</option><option>Import</option></select></label>
+  <label>From<input name="origin" required></label><label>To<input name="destination" required></label>
+  <label>Email<input type="email" name="email" required></label><button class="btn">Send shipment enquiry</button><output aria-live="polite"></output></form>
+</section>
+<div class="ticker" aria-hidden="true"><div></div></div>
+<div id="sections"></div>
+<section id="contact" class="dark split"><div><h2>Ready to start your global trade journey?</h2><p>Tell us what you want to buy, sell or move. Choose an enquiry type and describe your requirement.</p>
+<p style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+ <a class="btn" href="#contact" data-type="Business quote">Request a Business Quote</a>
+ <a class="btn ghost" href="#contact" data-type="Business partnership">Become a Business Partner</a>
+ <a class="btn ghost" href="#contact" data-type="Import / Export enquiry">Submit Import / Export Enquiry</a>
+ <a class="btn ghost" href="#contact" data-type="Contact Neon">Contact Neon</a>
+</p></div>
+ <form class="enquiry panel"><label>Enquiry type<select name="type" id="type"><option>Business quote</option><option>Business partnership</option><option>Import / Export enquiry</option><option>Contact Neon</option><option>Share feedback</option></select></label>
+ <label>Name<input name="name" required></label><label>Company<input name="company"></label><label>Email<input type="email" name="email" required></label>
+ <label>Requirement<textarea name="message" rows="4" required></textarea></label><button class="btn">Send enquiry</button><output aria-live="polite"></output></form></section>
+</main>
+<footer><div><a class="logo" href="#home"><img src="images/logo.png" alt=""><span>NEON<small>Global Trade &amp; Logistics</small></span></a><p>International export, import and trade coordination.</p></div>
+<div><a href="#about">About Us</a><a href="#services">Services</a><a href="#products">Products</a></div>
+<div><a href="#documents">Documentation</a><a href="#network">Global Network</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> Neon. All rights reserved.</small></footer>
+<script src="script.js"></script></body></html>
